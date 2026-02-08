@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+@import 'remixicon/fonts/remixicon.css';
+
+
+*{
+    scroll-behavior: smooth;
+    font-family: Outfit;
+}
+
+::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #cfcfcf;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #FF4C24;
+  border-radius: 10px;
+  border: 2px solid transparent; /* For padding around thumb */
+}

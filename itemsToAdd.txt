@@ -1,0 +1,4 @@
+signin logic when logged in (iske karan user aapna cart data database me add nahi ka sakta hai)
+to store the token and stay login even after reloding the webpage
+payment complete hone ke baad hi order section bane
+payment true ho tab thik hai warna order delete ho jaye aur payment failed ka notification aa jaye
